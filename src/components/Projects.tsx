@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -74,7 +74,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/LIVE-CODE-X",
     liveUrl: "https://live-code-x.netlify.app/",
-    image: "/projects/live-codex.png"
+    image: "/projects/live-codex.webp"
   },
   {
     id: "narrately",
@@ -104,7 +104,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/Narrately-AI-",
     liveUrl: "https://www.narrately.in/",
-    image: "/projects/narrately.png"
+    image: "/projects/narrately.webp"
   },
   {
     id: "docu-mind",
@@ -134,7 +134,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/DocuMind---RAG-based-Document-Q-A-Engine",
     liveUrl: "https://docu-mind-rag-based-document-q-a-en.vercel.app/upload",
-    image: "/projects/documind.png?v=1"
+    image: "/projects/documind.webp"
   },
   {
     id: "ai-security-scanner",
@@ -164,7 +164,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/AI-Security-Scanner",
     liveUrl: "https://ai-security-scanner-taupe.vercel.app/",
-    image: "/projects/ai-security-scanner.png"
+    image: "/projects/ai-security-scanner.webp"
   },
   {
     id: "ai-wellness",
@@ -194,7 +194,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/AI-Wellness-Health-Website",
     liveUrl: "https://wellnessaiweb.netlify.app/",
-    image: "/projects/ai-wellness.png"
+    image: "/projects/ai-wellness.webp"
   },
   {
     id: "self-healing-infra",
@@ -224,7 +224,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/Self-Healing-Web-App-Infrastructure",
     liveUrl: "",
-    image: "/projects/self-healing-infra.png?v=1"
+    image: "/projects/self-healing-infra.webp"
   },
   {
     id: "neuroscan-ai",
@@ -254,7 +254,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/NeuroScan-AI",
     liveUrl: "",
-    image: "/projects/neuroscan-ai.png"
+    image: "/projects/neuroscan-ai.webp"
   },
   {
     id: "alzheimer-detection",
@@ -284,7 +284,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/Alzheimer-Detection-Using-DL-Models-on-MRI-Images-with-PET-Scans",
     liveUrl: "",
-    image: "/projects/alzheimer-detection.png?v=1"
+    image: "/projects/alzheimer-detection.webp"
   },
   {
     id: "decentralized-lan",
@@ -314,7 +314,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/Decentralized-LAN-File-Sharing",
     liveUrl: "",
-    image: "/projects/lan-file-sharing.png"
+    image: "/projects/lan-file-sharing.webp"
   },
   {
     id: "dna-pathogen",
@@ -344,7 +344,7 @@ const projectsData = [
     ],
     githubUrl: "https://github.com/Shreyans-704/DNA-pathogen-prediction-ai",
     liveUrl: "",
-    image: "/projects/dna-pathogen.png"
+    image: "/projects/dna-pathogen.webp"
   }
 ];
 
@@ -405,9 +405,9 @@ export default function Projects() {
               DESKTOP — existing section header (untouched >= md)
              ============================================================ */}
           <div className="hidden md:block mb-12 md:mb-20">
-            <h3 className="text-2xl sm:text-3xl md:text-5xl font-bold tracking-tighter mb-3 md:mb-4 text-white">
+            <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold tracking-tighter mb-3 md:mb-4 text-white">
               Projects
-            </h3>
+            </h2>
             <p className="text-base md:text-lg text-gray-400 font-light max-w-xl leading-relaxed">
               Production-grade systems ranging from real-time synchronization pipelines to complex RAG inference engines.
             </p>
@@ -441,13 +441,13 @@ export default function Projects() {
                   </div>
                   
                   <div className="relative w-full mt-5 mb-5 sm:mt-6 sm:mb-6 lg:mt-8 lg:mb-10 z-10 flex items-center justify-center transform group-hover:scale-105 transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]">
-                     <motion.img layoutId={`image-${p.id}`} src={p.image} alt={p.title} className="w-full h-auto object-contain max-w-[80%] sm:max-w-[85%]" />
+                     <motion.img layoutId={`image-${p.id}`} src={p.image} alt={`${p.title} project preview`} width={1200} height={900} loading="lazy" decoding="async" className="w-full h-auto object-contain max-w-[80%] sm:max-w-[85%]" />
                   </div>
 
                   <div className="relative z-20 mt-auto">
-                     <motion.h4 layoutId={`tagline-${p.id}`} className="text-lg md:text-xl font-medium text-white/90 leading-tight">
+                     <motion.p layoutId={`tagline-${p.id}`} className="text-lg md:text-xl font-medium text-white/90 leading-tight">
                        {p.tagline}
-                     </motion.h4>
+                     </motion.p>
                   </div>
 
                   <div className="absolute inset-0 bg-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-3xl pointer-events-none" />
@@ -538,14 +538,14 @@ export default function Projects() {
                      </div>
                      
                      <div className="relative w-full mt-6 mb-6 sm:mt-8 sm:mb-8 z-10 flex items-center justify-center">
-                        <motion.img layoutId={`image-${p.id}`} src={p.image} alt={p.title} className="w-full h-auto object-contain drop-shadow-2xl max-w-[90%] md:max-w-[80%]" />
+                        <motion.img layoutId={`image-${p.id}`} src={p.image} alt={`${p.title} project preview`} width={1200} height={900} decoding="async" className="w-full h-auto object-contain drop-shadow-2xl max-w-[90%] md:max-w-[80%]" />
                      </div>
-                     <motion.h1 layoutId={`title-${p.id}`} className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tighter text-center mb-3 md:mb-4 px-2">
+                     <motion.h2 layoutId={`title-${p.id}`} className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tighter text-center mb-3 md:mb-4 px-2">
                         {p.title}
-                      </motion.h1>
-                      <motion.h4 layoutId={`tagline-${p.id}`} className="text-base md:text-lg font-light text-gray-400 text-center max-w-2xl px-2">
+                      </motion.h2>
+                      <motion.p layoutId={`tagline-${p.id}`} className="text-base md:text-lg font-light text-gray-400 text-center max-w-2xl px-2">
                         {p.tagline}
-                      </motion.h4>
+                      </motion.p>
                   </div>
 
                   {/* Content Body */}

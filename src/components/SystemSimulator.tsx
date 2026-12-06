@@ -277,10 +277,10 @@ export default function SystemSimulator() {
         >
           <div>
             <p className="text-blue-400 text-xs font-bold tracking-[0.25em] uppercase mb-2 sm:mb-3">Live Simulation</p>
-            <h3 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tighter text-white leading-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tighter text-white leading-tight">
               See How I Build<br />
               <span className="text-gray-500">Systems</span>
-            </h3>
+            </h2>
             <p className="text-gray-400 mt-3 md:mt-4 text-sm sm:text-base font-light max-w-lg leading-relaxed">
               Interact with a simplified simulation of real-time, scalable architecture. Trigger real engineering scenarios.
             </p>

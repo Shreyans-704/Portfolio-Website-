@@ -26,8 +26,11 @@ function StatImage({ title, url }: { title: string; url: string }) {
     <img
       src={url}
       alt={title}
+      width={495}
+      height={195}
       className="w-full h-auto rounded-lg select-none pointer-events-none"
       loading="lazy"
+      decoding="async"
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
     />
@@ -92,9 +95,9 @@ export default function GithubStats() {
                 className="group relative flex flex-col p-6 rounded-[2rem] bg-white/[0.02] border border-white/10 backdrop-blur-md hover:bg-white/[0.04] hover:shadow-[0_0_40px_rgba(59,130,246,0.1)] transition-all duration-500 overflow-hidden"
               >
                 <div className="mb-6">
-                  <h4 className="text-sm font-bold tracking-widest text-white uppercase opacity-50 mb-4">
+                  <h3 className="text-sm font-bold tracking-widest text-white uppercase opacity-50 mb-4">
                     {stat.title}
-                  </h4>
+                  </h3>
                   <div className="w-full h-px bg-white/5" />
                 </div>
 

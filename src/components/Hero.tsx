@@ -89,9 +89,9 @@ export default function Hero() {
 
         {/* Main Heading Container with explicit margin to prevent collision */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 1, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.21, 0.47, 0.32, 0.98] }}
+          transition={{ duration: 0.6, ease: [0.21, 0.47, 0.32, 0.98] }}
           className="relative mb-6 md:mb-10 lg:mb-16 w-full"
         >
           {/* Parallax Wrapper */}
@@ -113,9 +113,9 @@ export default function Hero() {
 
         {/* Subtitle */}
         <motion.h2
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.15, ease: [0.21, 0.47, 0.32, 0.98] }}
+          transition={{ duration: 0.6, delay: 0.1, ease: [0.21, 0.47, 0.32, 0.98] }}
           className="text-base sm:text-xl md:text-3xl font-light text-gray-200 tracking-tight leading-relaxed max-w-3xl m-0 mb-5 md:mb-6 px-2 md:px-0"
         >
           Building real-time systems, AI applications, and production-grade web platforms.
@@ -123,9 +123,9 @@ export default function Hero() {
 
         {/* Subtext — metadata row */}
         <motion.p
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 0.7 }}
           animate={{ opacity: 0.7 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
           className="m-0 mb-0 px-4 text-balance"
         >
           <span className="hidden sm:inline text-xs md:text-sm font-medium text-gray-300 uppercase tracking-[0.15em] md:tracking-[0.2em]">
@@ -143,9 +143,9 @@ export default function Hero() {
          ============================================================ */}
       <div className="mobile-hero relative z-20 flex md:hidden flex-col items-start text-left w-full max-w-full overflow-x-clip px-5 xs:px-6 pt-[clamp(72px,10vh,96px)] pb-[clamp(1.5rem,4vh,3rem)]">
         <motion.div
-          initial={{ opacity: 0, y: 18 }}
+          initial={{ opacity: 1, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: [0.21, 0.47, 0.32, 0.98] }}
+          transition={{ duration: 0.5, ease: [0.21, 0.47, 0.32, 0.98] }}
           className="mobile-hero-inner relative z-[1] w-full max-w-full flex flex-col items-start grow gap-[clamp(0.875rem,2.5vh,1.5rem)]"
         >
           {/* 1. Status / Role Badge */}
@@ -163,9 +163,9 @@ export default function Hero() {
           <div className="w-full flex flex-col items-start gap-5">
             <div className="flex flex-row items-center gap-5">
               <div className="min-w-0 flex-1">
-                <h1 className="mobile-hero-name mt-0 font-bold tracking-[-0.02em] leading-[1.02] text-balance text-[clamp(1.75rem,8vw,2.6rem)] text-white">
+                <p className="mobile-hero-name mt-0 font-bold tracking-[-0.02em] leading-[1.02] text-balance text-[clamp(1.75rem,8vw,2.6rem)] text-white">
                   Hi, I'm Shreyans <span className="text-gray-300">👋</span>
-                </h1>
+                </p>
                 <p className="mt-2 text-[0.88rem] xs:text-[0.95rem] text-gray-400 leading-[1.65] font-light text-pretty">
                   Final-year IT student at NIT Jalandhar, graduating in 2027.
                 </p>
@@ -173,12 +173,11 @@ export default function Hero() {
               <div className="shrink-0">
                 <div className="relative w-24 h-24 xs:w-28 xs:h-28 shrink-0 overflow-hidden rounded-full border border-white/10 bg-[#08090B]/40 shadow-lg">
                   <Image
-                    src="/profile.png"
+                    src="/profile.webp"
                     alt="Shreyans Jaiswal"
                     fill
-                    unoptimized
                     className="object-cover object-center"
-                    sizes="(max-width: 767px) 96px, 112px"
+                    sizes="112px"
                     priority
                   />
                 </div>

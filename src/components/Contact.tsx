@@ -19,9 +19,9 @@ export default function Contact() {
         transition={{ duration: 0.8 }}
         className="max-w-4xl px-6 w-full"
       >
-        <h3 className="text-[clamp(1.75rem,8vw,4.5rem)] font-bold tracking-tighter mb-6 leading-[1.1] text-white drop-shadow-xl px-4 md:px-0">
+        <h2 className="text-[clamp(1.75rem,8vw,4.5rem)] font-bold tracking-tighter mb-6 leading-[1.1] text-white drop-shadow-xl px-4 md:px-0">
           Let's build something impactful.
-        </h3>
+        </h2>
         <p className="text-base md:text-xl text-gray-400 mb-10 md:mb-16 font-light max-w-2xl mx-auto leading-relaxed px-2">
           Open to internships, Backend/DevOps/AI/Software roles, and high-impact collaborations.
         </p>

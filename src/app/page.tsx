@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Sidebar from "@/components/Sidebar";
 import Hero from "@/components/Hero";
 import SystemSimulator from "@/components/SystemSimulator";
@@ -12,12 +13,19 @@ import Achievements from "@/components/Achievements";
 import WhyMe from "@/components/WhyMe";
 import Contact from "@/components/Contact";
 
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
+
 const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Shreyans Jaiswal",
     url: "https://www.shreyansjaiswal.me",
+    image: "https://www.shreyansjaiswal.me/profile.webp",
     jobTitle: "Software Engineer & AI Developer",
     affiliation: {
       "@type": "EducationalOrganization",
@@ -27,7 +35,6 @@ const jsonLd = [
     sameAs: [
       "https://github.com/Shreyans-704",
       "https://linkedin.com/in/Shreyans-Jaiswal",
-      "https://x.com/Shreyans704",
     ],
   },
   {

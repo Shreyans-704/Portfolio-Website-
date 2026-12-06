@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const educationData = [
   {
     institution: "National Institute of Technology, Jalandhar",
@@ -10,14 +12,14 @@ const educationData = [
     institution: "Birla Public School, Doha",
     degree: "Science Stream (Physics, Chemistry, Mathematics)",
     duration: "Class IX – XII",
-    logo: "/images/bps-doha-logo.png",
+    logo: "/images/bps-doha-logo.webp",
     alt: "Birla Public School, Doha Logo",
   },
   {
     institution: "Queens of Angels Convent School, Bharuch",
     degree: "School Education",
     duration: "Class I – VIII",
-    logo: "/images/queens-angels-logo.png",
+    logo: "/images/queens-angels-logo.webp",
     alt: "Queens of Angels Convent School Logo",
   },
 ];
@@ -40,9 +42,11 @@ export default function Education() {
               <div className="flex flex-row items-center gap-3 md:gap-4 p-4 md:p-5">
                 {/* Official institution logo */}
                 <div className="shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-white overflow-hidden border border-white/[0.12] flex items-center justify-center">
-                  <img
+                  <Image
                     src={item.logo}
                     alt={item.alt}
+                    width={48}
+                    height={48}
                     className="w-full h-full object-contain"
                   />
                 </div>

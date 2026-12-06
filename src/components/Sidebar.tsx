@@ -169,9 +169,9 @@ export default function Sidebar() {
         {/* Brand / Logo */}
         <button type="button" onClick={() => handleNavClick("home")} aria-label="Go to home section" className="px-10 cursor-pointer shrink-0 text-left">
           <div className="relative w-12 h-12 rounded-2xl overflow-hidden mb-6 shadow-[0_0_30px_rgba(255,255,255,0.15)]">
-            <Image src="/logo.png" alt="Shreyans Logo" fill className="object-contain" />
+            <Image src="/logo.webp" alt="Shreyans Jaiswal Logo" fill sizes="48px" className="object-contain" />
           </div>
-          <h2 className="text-white font-semibold text-xl tracking-tight">Shreyans.</h2>
+          <p className="text-white font-semibold text-xl tracking-tight">Shreyans.</p>
           <p className="text-blue-400 font-medium text-[0.65rem] tracking-[0.2em] uppercase mt-2">Creative Engineer</p>
         </button>
 

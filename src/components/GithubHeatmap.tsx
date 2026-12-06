@@ -151,6 +151,7 @@ const HEATMAP_STYLES = `
 
   .github-heatmap-container {
     width: 100%;
+    min-height: 256px;
     border-radius: 2rem;
     background: rgba(255,255,255,0.02);
     border: 1px solid rgba(255,255,255,0.08);
@@ -364,6 +365,7 @@ const HEATMAP_STYLES = `
 
   @media (max-width: 640px) {
     .github-heatmap-container {
+      min-height: 236px;
       padding: 1.25rem 1rem 1rem;
       border-radius: 1.25rem;
     }
@@ -542,7 +544,7 @@ export default function GithubHeatmap() {
         >
           {/* ── Header ── */}
           <div className="heatmap-header-row">
-            <h4 className="heatmap-title">Contribution Calendar</h4>
+            <h3 className="heatmap-title">Contribution Calendar</h3>
             <span className="heatmap-total">
               {total.toLocaleString()} contributions in the last year
             </span>

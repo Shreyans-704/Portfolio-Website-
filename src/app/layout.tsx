@@ -4,7 +4,7 @@ import PortfolioAssistant from "@/components/PortfolioAssistant";
 import "./globals.css";
 import "./mobile.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -42,10 +42,6 @@ export const metadata: Metadata = {
     "Next.js",
     "Node.js",
   ],
-
-  alternates: {
-    canonical: siteUrl,
-  },
 
   robots: {
     index: true,

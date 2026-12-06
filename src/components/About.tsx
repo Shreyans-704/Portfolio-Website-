@@ -30,6 +30,24 @@ export default function About() {
           <p className="text-base md:text-lg text-gray-400 font-light leading-[1.7]">
             I'm an AI-native software developer who enjoys building useful products, automating workflows, and exploring backend systems, AI/ML, and developer tools. I like understanding how things work under the hood and contributing to open-source software.
           </p>
+          <div className="flex flex-wrap gap-3 pt-1">
+            <a
+              href="https://github.com/Shreyans-704"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-gray-200 text-xs font-medium hover:bg-white/10 transition-colors"
+            >
+              GitHub Profile
+            </a>
+            <a
+              href="https://linkedin.com/in/Shreyans-Jaiswal"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-gray-200 text-xs font-medium hover:bg-white/10 transition-colors"
+            >
+              LinkedIn Profile
+            </a>
+          </div>
         </div>
 
         {/* ============================================================
@@ -62,6 +80,24 @@ export default function About() {
                   </span>
                 ))}
               </div>
+              <div className="flex flex-wrap gap-3 mt-5">
+                <a
+                  href="https://github.com/Shreyans-704"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-gray-200 text-xs sm:text-sm font-medium hover:bg-white/10 transition-colors backdrop-blur-md"
+                >
+                  GitHub: @Shreyans-704
+                </a>
+                <a
+                  href="https://linkedin.com/in/Shreyans-Jaiswal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-gray-200 text-xs sm:text-sm font-medium hover:bg-white/10 transition-colors backdrop-blur-md"
+                >
+                  LinkedIn: Shreyans Jaiswal
+                </a>
+              </div>
             </div>
           </div>
 
@@ -72,12 +108,11 @@ export default function About() {
             
             <motion.div style={{ y: imgY }} className="relative w-full h-full rounded-[2rem] overflow-hidden border border-white/10 shadow-[0_0_60px_rgba(59,130,246,0.12)] bg-[#0a0a0c]">
               <Image 
-                src="/profile.png" 
-                alt="Shreyans Jaiswal" 
+                src="/profile.webp" 
+                alt="Shreyans Jaiswal — Software Engineer and AI Developer" 
                 fill 
                 className="object-cover object-top hover:scale-105 transition-transform duration-700 ease-out"
-                sizes="(max-width: 768px) 100vw, 50vw"
-                priority
+                sizes="(max-width: 768px) 1px, (max-width: 1280px) 45vw, 560px"
               />
               {/* Subtle gradient overlay at the bottom */}
               <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#0a0a0c]/60 to-transparent" />
