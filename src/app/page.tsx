@@ -5,6 +5,7 @@ import SystemSimulator from "@/components/SystemSimulator";
 import About from "@/components/About";
 import Education from "@/components/Education";
 import Experience from "@/components/Experience";
+import FreelanceWork from "@/components/FreelanceWork";
 import BottomNav from "@/components/BottomNav";
 import Projects from "@/components/Projects";
 import GithubStats from "@/components/GithubStats";
@@ -66,6 +67,7 @@ export default function Home() {
         <div id="about"><About /></div>
         <div id="education"><Education /></div>
         <div id="experience"><Experience /></div>
+        <div id="freelance"><FreelanceWork /></div>
         <div id="projects"><Projects /></div>
         <div id="github"><GithubStats /></div>
         <div id="skills"><Skills /></div>

@@ -8,7 +8,8 @@ import {
   SiTypescript, SiNodedotjs, SiExpress, SiPrisma, SiPostgresql, SiRedis, 
   SiDocker, SiJsonwebtokens, SiReact, SiTailwindcss, SiFramer, 
   SiPython, SiTensorflow, SiPytorch, SiOpencv, SiCplusplus, SiCmake, 
-  SiScikitlearn, SiPandas, SiSocketdotio, SiJest, SiSupabase, SiGrafana, SiPrometheus
+  SiScikitlearn, SiPandas, SiSocketdotio, SiJest, SiSupabase, SiGrafana, SiPrometheus,
+  SiNextdotjs, SiJavascript, SiVite, SiCss
 } from "react-icons/si";
 import MarqueeStrip from "./MarqueeStrip";
 
@@ -40,6 +41,10 @@ const TechIcon = ({ name }: { name: string }) => {
     "Supabase": <SiSupabase className="w-4 h-4 text-[#3ECF8E]" />,
     "Grafana": <SiGrafana className="w-4 h-4 text-[#F46800]" />,
     "Prometheus": <SiPrometheus className="w-4 h-4 text-[#E6522C]" />,
+    "Next.js": <SiNextdotjs className="w-4 h-4 text-white" />,
+    "JavaScript": <SiJavascript className="w-4 h-4 text-[#F7DF1E]" />,
+    "Vite": <SiVite className="w-4 h-4 text-[#646CFF]" />,
+    "CSS": <SiCss className="w-4 h-4 text-[#1572B6]" />,
   };
   
   return iconMap[name] || <div className="w-4 h-4 rounded-full bg-gray-700" />;
@@ -75,6 +80,66 @@ const projectsData = [
     githubUrl: "https://github.com/Shreyans-704/LIVE-CODE-X",
     liveUrl: "https://live-code-x.netlify.app/",
     image: "/projects/live-codex.webp"
+  },
+  {
+    id: "call2kitchen",
+    title: "Call2Kitchen",
+    category: "Voice AI Ordering",
+    tagline: "Voice AI that takes restaurant orders",
+    status: "AI PROJECT",
+    shortDesc: "AI-powered restaurant phone ordering system that uses voice AI to take customer orders and send them to a real-time kitchen dashboard.",
+    overview: "AI-powered restaurant phone ordering system that uses Bolna voice AI to take customer phone orders, validate menu items, prices, and availability server-side, confirm the order, and stream it to a real-time kitchen dashboard backed by Supabase.",
+    problem: "Restaurant staff miss phone orders during peak hours and manual order entry introduces pricing and availability errors.",
+    solution: "Built a voice AI phone ordering pipeline with server-side validation, explicit order confirmation, and a real-time kitchen dashboard.",
+    architecture: "Next.js frontend operations dashboard communicating with a TypeScript/Express.js backend, Bolna voice AI integration, and Supabase persistence.",
+    challenges: "Ensuring deterministic server-side validation of spoken menu items, prices, and stock availability before dispatching orders to the kitchen.",
+    features: [
+      "Voice AI agent takes phone orders",
+      "Server-side validation of menu items, prices, and availability",
+      "Order confirmation before it reaches the kitchen",
+      "Real-time kitchen dashboard for incoming orders",
+      "Orders persisted in Supabase"
+    ],
+    tech: ["TypeScript", "Next.js", "Express.js", "Supabase", "Bolna"],
+    metricsList: [
+      { value: "Voice AI", label: "Bolna Agent", icon: "🎙️" },
+      { value: "Real-Time", label: "Kitchen Sync", icon: "🍳" },
+      { value: "Supabase", label: "Order Persistence", icon: "🗄️" }
+    ],
+    githubUrl: "https://github.com/Shreyans-704/Call2Kitchen",
+    liveUrl: "",
+    image: "/projects/call2kitchen.webp",
+    alt: "Call2Kitchen voice AI phone ordering and kitchen dashboard illustration"
+  },
+  {
+    id: "first-step",
+    title: "First Step",
+    category: "FinTech Education",
+    tagline: "Investing readiness, in simple language",
+    status: "LIVE",
+    shortDesc: "Helps Indian Gen Z investors aged 20-26 understand whether they are financially ready to invest, create a flexible investment plan, and understand investment risks in simple language.",
+    overview: "An independent educational prototype built to help Indian Gen Z investors aged 20-26 assess financial readiness, design a flexible SIP plan with pause and resume options, and visualize long-term outcomes without jargon.",
+    problem: "First-time young investors with irregular income often struggle to know whether they are ready to invest and how risk affects their goals.",
+    solution: "Built a client-side investing readiness assessment, Safe-Start Flex SIP planner, Growth Simulator, and My Plan dashboard in plain language.",
+    architecture: "Client-side React and TypeScript application built with TanStack Start and Tailwind CSS, running entirely in the browser with no backend.",
+    challenges: "Presenting financial readiness, SIP flexibility, and market risk clearly for beginners without overwhelming jargon.",
+    features: [
+      "Financial Readiness Assessment",
+      "Safe-Start Flex SIP plan with pause and resume",
+      "Growth Simulator to visualise outcomes",
+      "My Plan dashboard",
+      "Runs fully in the browser, no backend"
+    ],
+    tech: ["TypeScript", "React", "TanStack Start", "Tailwind CSS"],
+    metricsList: [
+      { value: "20-26", label: "Target Age", icon: "🎯" },
+      { value: "Flex SIP", label: "Pause & Resume", icon: "📈" },
+      { value: "Client-Side", label: "Browser App", icon: "⚡" }
+    ],
+    githubUrl: "https://github.com/Shreyans-704/FirstStepGROWW-",
+    liveUrl: "https://first-step-groww.vercel.app/",
+    image: "/projects/first-step.webp",
+    alt: "First Step investing readiness website homepage"
   },
   {
     id: "narrately",
@@ -345,6 +410,65 @@ const projectsData = [
     githubUrl: "https://github.com/Shreyans-704/DNA-pathogen-prediction-ai",
     liveUrl: "",
     image: "/projects/dna-pathogen.webp"
+  },
+  {
+    id: "airbnb-clone",
+    title: "Airbnb Clone",
+    category: "Frontend Engineering",
+    tagline: "Airbnb-style stays interface",
+    status: "FRONTEND",
+    shortDesc: "An Airbnb-style stays listing interface built to practise real-world frontend development.",
+    overview: "An independent frontend recreation of a vacation-rental property listing experience, built with modular React components and pure CSS design tokens to practise layout precision and accessible UI patterns.",
+    problem: "Translating complex multi-column listing layouts, typography hierarchies, and interactive states cleanly into reusable frontend components.",
+    solution: "Built a responsive property listing page with React, Vite, and CSS design tokens.",
+    architecture: "Single-page frontend application built with React, Vite, JavaScript, and CSS design tokens.",
+    challenges: "Maintaining visual hierarchy, spacing rhythm, and responsive proportions across desktop and mobile viewports.",
+    features: [
+      "Property listing page recreation with photo gallery layout",
+      "Modular React components with CSS design tokens",
+      "Responsive desktop and mobile layout",
+      "Accessible UI structure and semantic markup"
+    ],
+    tech: ["JavaScript", "React", "Vite", "CSS"],
+    metricsList: [
+      { value: "React 19", label: "Vite 8", icon: "⚛️" },
+      { value: "CSS3", label: "Design Tokens", icon: "🎨" },
+      { value: "Frontend", label: "Listing UI", icon: "🏠" }
+    ],
+    githubUrl: "https://github.com/Shreyans-704/Airbnb-Clone-",
+    liveUrl: "https://airbnb-clone-gilt-seven.vercel.app/",
+    image: "/projects/airbnb-clone.webp",
+    alt: "Airbnb Clone property listing interface screenshot"
+  },
+  {
+    id: "dumpday",
+    title: "DumpDay",
+    category: "Client-Side Web App",
+    tagline: "100 photos. One collage.",
+    status: "LIVE",
+    shortDesc: "Turn 100 photos into one viral collage. Upload your dump, pick a vibe, and share it in seconds.",
+    overview: "A browser-based photo collage creator that lets users upload up to 100 photos, choose from 12 collage layouts with shuffle, and export a PNG collage instantly without an app, signup, or server uploads.",
+    problem: "Creating clean multi-photo dump collages typically requires mobile apps, accounts, or uploading personal photos to third-party servers.",
+    solution: "Built a fast client-side Next.js collage engine where all photo processing and PNG export run locally in the browser.",
+    architecture: "Next.js, TypeScript, and Tailwind CSS application performing client-side canvas/DOM layout and PNG export.",
+    challenges: "Handling up to 100 user photos smoothly in-browser with responsive layout switching and crisp PNG export.",
+    features: [
+      "Upload up to 100 photos in the browser",
+      "12 collage layouts with shuffle",
+      "PNG export of the finished collage",
+      "No app and no signup needed",
+      "Photos never leave the device - everything runs client-side"
+    ],
+    tech: ["TypeScript", "Next.js", "Tailwind CSS"],
+    metricsList: [
+      { value: "100", label: "Max Photos", icon: "🖼️" },
+      { value: "12", label: "Collage Layouts", icon: "🧩" },
+      { value: "100%", label: "Client-Side", icon: "🔒" }
+    ],
+    githubUrl: "https://github.com/Shreyans-704/dumpday",
+    liveUrl: "https://dumpday.app",
+    image: "/projects/dumpday.webp",
+    alt: "DumpDay photo collage website homepage"
   }
 ];
 
@@ -441,7 +565,7 @@ export default function Projects() {
                   </div>
                   
                   <div className="relative w-full mt-5 mb-5 sm:mt-6 sm:mb-6 lg:mt-8 lg:mb-10 z-10 flex items-center justify-center transform group-hover:scale-105 transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]">
-                     <motion.img layoutId={`image-${p.id}`} src={p.image} alt={`${p.title} project preview`} width={1200} height={900} loading="lazy" decoding="async" className="w-full h-auto object-contain max-w-[80%] sm:max-w-[85%]" />
+                     <motion.img layoutId={`image-${p.id}`} src={p.image} alt={("alt" in p && p.alt) ? p.alt : `${p.title} project preview`} width={1200} height={900} loading="lazy" decoding="async" className="w-full h-auto object-contain object-top max-w-[80%] sm:max-w-[85%] rounded-xl" />
                   </div>
 
                   <div className="relative z-20 mt-auto">
@@ -494,9 +618,16 @@ export default function Projects() {
                     )}
 
                     {/* Arrow: ml-auto pushes it right, flex-shrink-0 prevents squeeze */}
-                    <div className="ml-auto flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:border-white/30 group-hover:bg-white/10 transition-all bg-[#121820]">
+                    <a
+                      href={p.liveUrl || p.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      aria-label={p.liveUrl ? `Visit ${p.title} live site` : `View ${p.title} on GitHub`}
+                      className="ml-auto flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:border-white/30 group-hover:bg-white/10 transition-all bg-[#121820]"
+                    >
                        <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-gray-400 group-hover:text-white group-hover:-rotate-45 transition-all duration-300" />
-                    </div>
+                    </a>
                   </div>
                 </div>
               </motion.div>
@@ -538,7 +669,7 @@ export default function Projects() {
                      </div>
                      
                      <div className="relative w-full mt-6 mb-6 sm:mt-8 sm:mb-8 z-10 flex items-center justify-center">
-                        <motion.img layoutId={`image-${p.id}`} src={p.image} alt={`${p.title} project preview`} width={1200} height={900} decoding="async" className="w-full h-auto object-contain drop-shadow-2xl max-w-[90%] md:max-w-[80%]" />
+                        <motion.img layoutId={`image-${p.id}`} src={p.image} alt={("alt" in p && p.alt) ? p.alt : `${p.title} project preview`} width={1200} height={900} decoding="async" className="w-full h-auto object-contain object-top drop-shadow-2xl max-w-[90%] md:max-w-[80%] rounded-xl" />
                      </div>
                      <motion.h2 layoutId={`title-${p.id}`} className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tighter text-center mb-3 md:mb-4 px-2">
                         {p.title}
