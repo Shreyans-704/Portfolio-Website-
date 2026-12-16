@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BootScreen from "@/components/BootScreen";
 import Sidebar from "@/components/Sidebar";
 import Hero from "@/components/Hero";
 import SystemSimulator from "@/components/SystemSimulator";
@@ -54,7 +55,8 @@ const jsonLd = [
 
 export default function Home() {
   return (
-    <main className="bg-[#0f0f11] min-h-screen font-sans selection:bg-blue-500/30 selection:text-white relative overflow-x-hidden">
+    <main tabIndex={-1} className="bg-[#0f0f11] min-h-screen font-sans selection:bg-blue-500/30 selection:text-white relative overflow-x-hidden outline-none">
+      <BootScreen />
       {/* JSON-LD Structured Data */}
       <script
         type="application/ld+json"

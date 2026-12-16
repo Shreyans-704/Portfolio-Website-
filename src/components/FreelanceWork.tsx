@@ -8,7 +8,7 @@ import MarqueeStrip from "./MarqueeStrip";
 type FreelanceCard = {
   id: string;
   title: string;
-  badge: "CONCEPT DEMO" | "CLIENT WORK" | "SERVICE";
+  badge: "CONCEPT DEMO" | "CLIENT WORK" | "LIVE PRODUCT";
   image: string;
   alt: string;
   description: string;
@@ -17,6 +17,8 @@ type FreelanceCard = {
   ctaLabel: string;
   href: string;
   external: boolean;
+  secondaryLabel?: string;
+  secondaryHref?: string;
 };
 
 const freelanceCards: FreelanceCard[] = [
@@ -78,23 +80,25 @@ const freelanceCards: FreelanceCard[] = [
     external: false,
   },
   {
-    id: "ai-automation",
-    title: "AI Automation for Businesses",
-    badge: "SERVICE",
-    image: "/freelance/ai-automation.webp",
-    alt: "AI automation workflow for WhatsApp replies, bookings, and CRM integration",
+    id: "leadpage-tools",
+    title: "LeadPage Tools",
+    badge: "LIVE PRODUCT",
+    image: "/freelance/leadpage-tools.webp",
+    alt: "LeadPage Tools homepage for local business QR and enquiry tools",
     description:
-      "AI automation systems that reply to customers, capture leads, and handle bookings automatically, so businesses never miss an enquiry.",
+      "My own product for local businesses. Free QR and enquiry tools that turn Instagram and WhatsApp enquiries into one organised inbox, so no customer enquiry gets lost.",
     bullets: [
-      "WhatsApp chatbot and auto-replies",
-      "Lead capture and automatic follow-ups",
-      "Booking, reminder, and review-reply automation",
-      "CRM and Google Sheets integration",
+      "6 free tools: WhatsApp QR, Google review QR, menu QR, Instagram bio link, offer and booking page, enquiry page",
+      "Every enquiry lands in one inbox with follow-up tracking",
+      "Printable QR posters for counters, tables, and shop windows",
+      "Built, deployed, and maintained by me end to end",
     ],
-    tags: ["AI Chatbots", "WhatsApp Automation", "Lead Systems"],
-    ctaLabel: "Work With Me",
-    href: "#contact",
-    external: false,
+    tags: ["QR Tools", "Lead Generation", "SaaS Product"],
+    ctaLabel: "Try LeadPage Tools",
+    href: "https://leadpage-tools.vercel.app",
+    external: true,
+    secondaryLabel: "Work With Me",
+    secondaryHref: "#contact",
   },
 ];
 
@@ -108,7 +112,7 @@ const servicesStrip = [
 const badgeStyles: Record<FreelanceCard["badge"], string> = {
   "CONCEPT DEMO": "text-cyan-400 border-cyan-500/25 bg-cyan-500/10",
   "CLIENT WORK": "text-emerald-400 border-emerald-500/25 bg-emerald-500/10",
-  SERVICE: "text-blue-400 border-blue-500/25 bg-blue-500/10",
+  "LIVE PRODUCT": "text-blue-400 border-blue-500/25 bg-blue-500/10",
 };
 
 export default function FreelanceWork() {
@@ -142,7 +146,7 @@ export default function FreelanceWork() {
             </h2>
             <p className="text-base md:text-lg text-gray-400 font-light max-w-3xl leading-relaxed mb-8">
               I help cafes, restaurants, and local businesses get more customers with fast websites,
-              Meta Ads, social media content, and AI automation that saves time.
+              Meta Ads, social media content, and my own product LeadPage Tools for QR and enquiry management.
             </p>
 
             {/* Services Strip */}
@@ -221,8 +225,8 @@ export default function FreelanceWork() {
                     ))}
                   </div>
 
-                  {/* Card Action Button */}
-                  <div className="pt-4 border-t border-white/[0.06]">
+                  {/* Card Action Button(s) */}
+                  <div className="pt-4 border-t border-white/[0.06] flex flex-wrap items-center gap-3">
                     {card.external ? (
                       <a
                         href={card.href}
@@ -240,6 +244,16 @@ export default function FreelanceWork() {
                         className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-white/[0.06] border border-white/15 text-white font-semibold text-sm hover:bg-white/15 transition-colors w-full sm:w-auto"
                       >
                         <span>{card.ctaLabel}</span>
+                        <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      </a>
+                    )}
+                    {card.secondaryLabel && card.secondaryHref && (
+                      <a
+                        href={card.secondaryHref}
+                        onClick={scrollToContact}
+                        className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-white/[0.06] border border-white/15 text-white font-semibold text-sm hover:bg-white/15 transition-colors w-full sm:w-auto"
+                      >
+                        <span>{card.secondaryLabel}</span>
                         <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                       </a>
                     )}
